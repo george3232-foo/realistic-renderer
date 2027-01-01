@@ -1,0 +1,86 @@
+{
+  "lambert_and_ramp": {
+    "ok": true,
+    "linear": [
+      0.0,
+      0.179931640625,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "srgb": [
+      0,
+      118,
+      188,
+      255,
+      255
+    ]
+  },
+  "authored_and_default_cutoffs": {
+    "ok": true,
+    "coverage": [
+      0.7539267015706806,
+      0.4973821989528796,
+      0.24607329842931938
+    ]
+  },
+  "mirrored_tangent": {
+    "ok": true,
+    "normals": [
+      [
+        0.6005859375,
+        0.498046875,
+        0.6240234375
+      ],
+      [
+        0.6005859375,
+        0.498046875,
+        0.6240234375
+      ]
+    ]
+  },
+  "metal_rough_progression": {
+    "ok": true,
+    "roughness": [
+      0.0799560546875,
+      0.2998046875,
+      0.51953125,
+      0.73974609375,
+      0.9599609375
+    ],
+    "metallic": [
+      1.0,
+      0.0
+    ]
+  },
+  "white_furnace": {
+    "ok": true,
+    "peak": 0.97021484375
+  },
+  "MetalRoughSpheres": {
+    "ok": true,
+    "sha256": "450c05557b0823a10835e32c05caf77a7b175eba94516555c1c9bb084f563f01",
+    "triangles": 501776
+  },
+  "AlphaBlendModeTest": {
+    "ok": true,
+    "sha256": "37c3577d143071b42dd46e9d942b157837eb25c6340112171d7faecaa987b14e",
+    "triangles": 61
+  },
+  "NormalTangentMirrorTest": {
+    "ok": true,
+    "sha256": "31ce5f3c873fc55531a17ccacf001e3d1d482a508695aa826fa79cc196e0ce78",
+    "triangles": 5240
+  },
+  "chart": {
+    "ok": true,
+    "sha256": "2fbd0702ff09c1571eaf77509c655ff670f01b16e9b3a17dec64d1265595603c",
+    "triangles": 31434
+  },
+  "malformed": {
+    "ok": true
+  },
+  "gl33": {
+    "ok": true
+  }
+}

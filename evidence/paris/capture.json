@@ -1,0 +1,43 @@
+{
+  "device": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+  "render_read_s": 0.5866750490095001,
+  "startup_s": 0.9611996879975777,
+  "bake_s": 69.8247388539894,
+  "peak_bytes": 148099453,
+  "sha256": {
+    "paris.glb": "724816d5f31fb2555a518590fdc785ecccec55e517d7964d9994e2f6bf605c22",
+    "paris.light.bin": "3f68417a64e1269ded53bdf640214b7628991ffa41e7305950359570be0651a4",
+    "Paris.png": "2ae1390d4c8a4e8be1ed5c157439dcea81c8bd848e56dbe021fffe316a564498",
+    "Paris.exr": "20a8830e34bf4ab16b3428872363ace9d9ec115c3d5796f30813d514f8419d23",
+    "Avenue.png": "e8b67c36184c7b3238611638a0f705c263a86de84d0c4ab2126bc5d1994b35a0"
+  },
+  "radiance_range": [
+    0.015869140625,
+    2.75
+  ],
+  "max_display_error": 1,
+  "changed_pixels": 121,
+  "comparison": {
+    "luma_means": [
+      169.05,
+      171.43
+    ],
+    "luma_mae": {
+      "sigma_0": 37.395,
+      "sigma_10": 19.403,
+      "sigma_25": 12.788
+    },
+    "rgb_means": [
+      [
+        181.31,
+        166.32,
+        159.96
+      ],
+      [
+        184.29,
+        168.6,
+        161.58
+      ]
+    ]
+  }
+}

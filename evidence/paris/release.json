@@ -1,0 +1,34 @@
+{
+  "engine": "2f313935f4e4b45bd38da2abe14cc9d2452ca7dacbdcedf38d99a110b4fc1968",
+  "court_v1_identical_views": 21,
+  "original_manifest_passed": 18,
+  "riad_identical": true,
+  "ctest": "100% tests passed, 0 tests failed out of 8",
+  "paris_controls": true,
+  "package": {
+    "sha256": "782e1e1a20f0c583148639c9f5601d07e1d3d12a74b7bb30cc4631d80ed85934",
+    "size_bytes": 32117556,
+    "entries_verified": 90,
+    "geometry_regeneration_identical": true,
+    "rendered_pair_identical": true,
+    "viewer_tour": {
+      "adaptations": 0,
+      "angle": 0,
+      "distance": 0,
+      "drawable": [
+        480,
+        720
+      ],
+      "drawn": 76,
+      "eye": [
+        -0.42173951864242554,
+        1.649999976158142,
+        -1.488492488861084
+      ],
+      "interactive": 76,
+      "pitch": 16.48167610168457,
+      "samples": 0,
+      "yaw": 0
+    }
+  }
+}

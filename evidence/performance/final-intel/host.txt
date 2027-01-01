@@ -1,0 +1,19 @@
+2026-12-31T02:52:10+05:30
+Linux 6.18.12+kali-amd64 x86_64 GNU/Linux
+47075a43d7a2e8ba06d672ca2f9d1cfb2167f9d3
+   1920x1080     59.98*+  59.97    59.96    59.93  
+/sys/class/thermal/thermal_zone1/temp:75000
+/sys/class/thermal/thermal_zone1/type:x86_pkg_temp
+/sys/class/power_supply/ACAD/online:1
+    PID COMMAND         %CPU   RSS
+ 292750 AppRun           5.9 105452
+ 290172 Xorg             5.5 178772
+   4505 opencode-cli     1.7 532392
+ 290601 xfwm4            1.4 93588
+   1401 python3          0.6 25320
+   1400 python3          0.3 23556
+ 315957 kworker/0:1-i91  0.3     0
+ 290637 Thunar           0.3 48592
+    831 dbus-daemon      0.2  6172
+ 334376 kworker/u33:0+i  0.2     0
+ 290702 wrapper-2.0      0.2 66080

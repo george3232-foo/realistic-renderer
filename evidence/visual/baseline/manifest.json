@@ -1,0 +1,192 @@
+{
+  "renderer": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+  "version": "4.6 (Core Profile) Mesa 26.1.2-1",
+  "asset_sha256": "9e4a269e763cb31d41bb2ac85470295a8663d2a88f05f15c9b33c13a4f3888b2",
+  "reason": "First reviewed development reference. Explicit manual sRGB quantization, energy-conserving environment response, normalized normal-map and coverage-corrected leaf mips. Prior comparison artifacts retained in evidence/tests/before.",
+  "sha256_shaders": {
+    "depth.frag": "caf5a1b401dbb8e1b460d23229d8e32d62c95f257cf85a06f20f5e81013d862e",
+    "history.frag": "b1758fa5f14a543071803a1ad131bdd1b3e2e212d20142aa479c5ffa10eb71a3",
+    "output.frag": "a5937a906716c1ec4c7af4fa4468f5c7a953221b4282509d156299e8bdc859d6",
+    "pbr.frag": "d414bb80b2326b5c03b2f0309b5f4e6c0c5f39203893c794acecbc2bfa88a614",
+    "screen.vert": "0f98dcefcb19810a7d6f43585ededdc3ac745bf155580f06589029bc88fb03f6",
+    "sky.frag": "8c58ca5dd2fcaaced1f9c2efac61ccfcdd3ef62ca566c432d41615fa4e42d8b0",
+    "surface.vert": "c495b596d3a6e896f4976b6bd56eac2183d5802814f797e5662e0343d33ab4bc",
+    "water.frag": "596b4f255de5bafe037ee7badfdab5ce9b5cb85b0b2ef0bf747f602891ecf860"
+  },
+  "views": {
+    "A": {
+      "sha256": "b042dd99c65c5e465966e288a4e3d4a757ecd455b6c10499fdf4c83126ca4175",
+      "args": [
+        "--time",
+        "0",
+        "--planar"
+      ]
+    },
+    "A-walk": {
+      "sha256": "fc9f922d20cba144502ae3cf7fb1b867cf8aaad09b1d6cc4d907fd7b4a514f4e",
+      "args": [
+        "--time",
+        "0"
+      ]
+    },
+    "A-rest": {
+      "sha256": "90bf613945458942948faf988d8e416ece67b4526c8a815b1b7ec98f32b65b7d",
+      "args": [
+        "--time",
+        "0",
+        "--spp",
+        "8",
+        "--planar"
+      ]
+    },
+    "B": {
+      "sha256": "df866404d59ab7a590bfad05e1efcdccba1cab12ddb9ef2f95ceebfb80239bb5",
+      "args": [
+        "--time",
+        "10",
+        "--planar"
+      ]
+    },
+    "B-walk": {
+      "sha256": "df866404d59ab7a590bfad05e1efcdccba1cab12ddb9ef2f95ceebfb80239bb5",
+      "args": [
+        "--time",
+        "10"
+      ]
+    },
+    "B-rest": {
+      "sha256": "0cc7e00c836d8f1b3cc7364079e031d42e3433cd6e8b810468c9ab5cdfbfc1f0",
+      "args": [
+        "--time",
+        "10",
+        "--spp",
+        "8",
+        "--planar"
+      ]
+    },
+    "C": {
+      "sha256": "1b7c179451023a5cb11e16b45d49964c0e502aaadfe51bb05ed2d724fdbcd257",
+      "args": [
+        "--time",
+        "16",
+        "--planar"
+      ]
+    },
+    "C-walk": {
+      "sha256": "1b7c179451023a5cb11e16b45d49964c0e502aaadfe51bb05ed2d724fdbcd257",
+      "args": [
+        "--time",
+        "16"
+      ]
+    },
+    "C-rest": {
+      "sha256": "9ca93c551676e92540145ed0b9d155efae4b41b8dcdc344419382c6eea4d1848",
+      "args": [
+        "--time",
+        "16",
+        "--spp",
+        "8",
+        "--planar"
+      ]
+    },
+    "D": {
+      "sha256": "ef59f8d10d3a6d5051f73245eeab8cf73b5427d3c97644ce976d32234ea05ffe",
+      "args": [
+        "--time",
+        "19",
+        "--planar"
+      ]
+    },
+    "D-walk": {
+      "sha256": "ef59f8d10d3a6d5051f73245eeab8cf73b5427d3c97644ce976d32234ea05ffe",
+      "args": [
+        "--time",
+        "19"
+      ]
+    },
+    "D-rest": {
+      "sha256": "73c4a216a027833349de724eb2a0c1a50a448a1281c67488eff4515b16c8dd8a",
+      "args": [
+        "--time",
+        "19",
+        "--spp",
+        "8",
+        "--planar"
+      ]
+    },
+    "E": {
+      "sha256": "b12ae6a0aee3ab39bc942efaddf241496902bdfc8ea45b264b6d9a673d4f939d",
+      "args": [
+        "--time",
+        "22",
+        "--planar"
+      ]
+    },
+    "E-walk": {
+      "sha256": "9fa2b87f6864f036776bd5498bec59fe145c2b0e2b01738a62f91b8665d54023",
+      "args": [
+        "--time",
+        "22"
+      ]
+    },
+    "E-rest": {
+      "sha256": "ff0126f10c320b99dc1817e0a7fd21b11baddf8359e46e6cb99fa7b54d338e1b",
+      "args": [
+        "--time",
+        "22",
+        "--spp",
+        "8",
+        "--planar"
+      ]
+    },
+    "F": {
+      "sha256": "35e0556d68e9c6aa48f21d327f1aaa6854a4f2703054793d156bba78c8ad8bd8",
+      "args": [
+        "--time",
+        "30",
+        "--planar"
+      ]
+    },
+    "F-walk": {
+      "sha256": "031f00d6716988e66e36da1c881dd5ef1422a5938db959d22cfc5ae78e6d1a6f",
+      "args": [
+        "--time",
+        "30"
+      ]
+    },
+    "F-rest": {
+      "sha256": "8f6ec858b972da9a94845ad86ccee0ff68bc13025252cd8d3e7b362ee6b50d89",
+      "args": [
+        "--time",
+        "30",
+        "--spp",
+        "8",
+        "--planar"
+      ]
+    },
+    "pool": {
+      "sha256": "59ca1f234e3da08ba28f5ef64950ed13003f68eb59d8e04997f3bd53ac006e6e",
+      "args": [
+        "--planar",
+        "--pose",
+        "pool"
+      ]
+    },
+    "edge": {
+      "sha256": "1c5a71c2d7b7307296a60628d1026adb58465be910916d99fc841d74d75ba3ff",
+      "args": [
+        "--planar",
+        "--pose",
+        "edge"
+      ]
+    },
+    "hinge": {
+      "sha256": "f5b6dddfb639ab23e8310cfdc4962bc33c75421fd6b83dfb96cdc9c1f4c53183",
+      "args": [
+        "--planar",
+        "--pose",
+        "hinge"
+      ]
+    }
+  }
+}

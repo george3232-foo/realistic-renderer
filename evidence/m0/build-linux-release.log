@@ -1,0 +1,34 @@
+-- The C compiler identification is GNU 15.3.0
+-- The CXX compiler identification is GNU 15.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.6.1") found components: Crypto
+-- Found Python3: /usr/bin/python3 (found version "3.13.12") found components: Interpreter
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/kali/Desktop/claude-projects/realistic-renderer/build/linux-release
+[  7%] Building C object CMakeFiles/rr_deps.dir/.deps/mikk/mikktspace.c.o
+[ 14%] Building C object CMakeFiles/rr_deps.dir/third_party/glad/src/gl.c.o
+[ 21%] Building C object CMakeFiles/rr_deps.dir/src/import.c.o
+[ 28%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/vcacheoptimizer.cpp.o
+[ 35%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/vfetchoptimizer.cpp.o
+[ 42%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/allocator.cpp.o
+[ 50%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/indexgenerator.cpp.o
+[ 57%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/simplifier.cpp.o
+[ 64%] Linking CXX static library librr_deps.a
+[ 64%] Built target rr_deps
+[ 71%] Building CXX object CMakeFiles/rr.dir/cmake_pch.hxx.gch
+[ 85%] Building CXX object CMakeFiles/rr.dir/src/main.cpp.o
+[ 85%] Building CXX object CMakeFiles/rr.dir/src/gl.cpp.o
+[ 92%] Building CXX object CMakeFiles/rr.dir/src/probe.cpp.o
+[100%] Linking CXX executable rr
+[100%] Built target rr
+( cmake --preset $p && cmake --build --preset $p; )  24.32s user 1.48s system 140% cpu 18.361 total

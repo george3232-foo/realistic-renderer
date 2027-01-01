@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canal Court · Paris comparison</title>
+<style>
+:root{color-scheme:dark;--paper:#eee9df;--muted:#aaa9a6;--accent:#f0c795;--edge:#3d3c3a;font-family:system-ui,sans-serif;background:#131414;color:var(--paper)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;padding:clamp(15px,2.5vw,48px)}main{max-width:1250px;margin:auto}
+header,nav,.linkbar,.top,footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{margin:0 0 19px}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.19em;font-weight:600;font-size:11px}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(25px,3vw,43px);margin:6px 0 0;letter-spacing:-.035em;line-height:1.14}
+nav{background:#202221;border:1px solid var(--edge);padding:4px;gap:2px;border-radius:10px}button{cursor:pointer;font:600 13px system-ui,sans-serif;background:none;color:var(--muted);border:0;border-radius:6px;padding:10px 15px}
+button[aria-pressed=true]{color:#1d1c1a;background:var(--paper)}button:hover[aria-pressed=false]{color:#fff}
+.viewer{margin-inline:auto;max-width:min(100%,max(820px,calc((100dvh - 203px)*1.333)));display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.6vw,28px)}.cell{margin:0;min-width:0}.top,.linkbar{font-size:14px;line-height:1.5;padding:10px 0;gap:5px}.top span,.muted{font-size:12px;color:var(--muted)}
+img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}.frame{position:relative;aspect-ratio:1045/1568;overflow:hidden;background:#202120}
+#over{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}#curtain{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:ew-resize;touch-action:pan-y}
+#line{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:white;box-shadow:0 0 6px #0007;pointer-events:none}
+#line:after{content:'‹  ›';position:absolute;display:grid;place-items:center;top:50%;left:50%;translate:-50% -50%;width:36px;height:36px;color:white;border-radius:50%;background:#171815cf;border:1.5px solid white;font-size:20px;letter-spacing:1px}
+.frame:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:3px}.one{margin:auto;width:min(100%,max(386px,calc((100dvh - 247px)*.66646)))}
+[hidden]{display:none!important}a{color:var(--paper);text-underline-offset:4px;text-decoration-color:#807969}a:hover{color:var(--accent)}
+footer{border-top:1px solid var(--edge);margin-top:22px;padding-top:15px;font-size:12px;color:#bbb;line-height:1.7}footer a{display:inline-block;margin-right:15px}p{margin:0} .hint{text-align:center;font-size:13px;margin-top:10px;color:var(--muted)}
+@media(max-width:890px){.viewer{grid-template-columns:1fr}main{max-width:740px}header{gap:17px}button{flex:1;white-space:nowrap;font-size:12px;padding:9px}nav{width:100%}.top{font-size:13px}.top span{font-size:11px}.linkbar{padding:5px 0}footer{gap:7px;margin-top:16px}.one{width:100%}}
+</style>
+<main>
+<header><div><div class="eyebrow">Canal Court · Paris · Exterior study</div><h1>Rue des Horloges</h1></div>
+<nav aria-label="Compare views"><button data-show="pair" aria-pressed="true">Side by side</button><button data-show="split" aria-pressed="false">Slider</button><button data-show="single" aria-pressed="false">Render</button></nav></header>
+<section class="viewer" id="pair">
+<figure class="cell"><figcaption class="top">Reference photograph <span>Reference.jpg · 1045 × 1568</span></figcaption><div class="frame"><img src="Reference.jpg" alt="Eiffel Tower seen between Parisian stone façades"></div></figure>
+<figure class="cell"><figcaption class="top">Our 3D render <span>Canal Court · 1045 × 1568</span></figcaption><div class="frame"><img src="Paris.png" alt="Same composition reconstructed and lit in the native Canal Court renderer"></div></figure>
+</section>
+<section class="one" id="split" hidden>
+<div class="top">Photograph <span>Our 3D render</span></div>
+<div class="frame" id="wipe" style="--split:50%"><img src="Paris.png" alt="Reconstructed Paris street"><img id="over" src="Reference.jpg" alt="Photograph"><div id="line"></div><input type="range" value="50" min="0" max="100" step="0.25" id="curtain" aria-label="Percentage of photograph visible"></div>
+<p class="hint">Drag across the image or use the arrow keys to compare.</p>
+</section>
+<section class="one" id="single" hidden><div class="top">Our 3D render <span>Intel UHD 630 · 32 samples per pixel</span></div><a href="Paris.png"><img src="Paris.png" alt="Reconstructed Paris street. Open the full-size image."></a></section>
+<footer><p>Reconstructed in 3D from a single street photograph.</p>
+<div><a href="Paris.png">Full render</a><a href="Avenue.png">Second view</a><a href="Comparison.png">Comparison PNG</a><a href="Paris-Renderer-Linux.zip" download>Linux bundle</a><a href="Paris.exr" download>Linear EXR</a></div></footer>
+</main>
+<script>
+const sections=['pair','split','single'],buttons=document.querySelectorAll('button');
+function show(k){for(const id of sections)document.getElementById(id).hidden=id!==k;for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.show===k))}
+for(const b of buttons)b.addEventListener('click',()=>show(b.dataset.show));
+const curtain=document.getElementById('curtain');curtain.oninput=()=>document.getElementById('wipe').style.setProperty('--split',curtain.value+'%');
+if(matchMedia('(max-width: 890px)').matches)show('split');
+</script>
+</html>

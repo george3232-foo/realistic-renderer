@@ -1,0 +1,41 @@
+{
+  "file": "Paris-Walk.mp4",
+  "sha256": "e4d1e0e5d0cc36f89ad7c4b21cb24c18ca15b7e67e5b4e484a58c64f11bb3bb2",
+  "bytes": 35318418,
+  "duration_s": 12.0,
+  "dimensions": [
+    960,
+    1440
+  ],
+  "fps": "30/1",
+  "frames": 360,
+  "video": "h264",
+  "audio": "aac",
+  "audio_hz": "48000",
+  "contact_lags_samples": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "minimum_contact_correlation": 0.9994290507355514,
+  "mean_abs_change": 3.5775368213653564,
+  "max_abs_change": 8.686822891235352
+}

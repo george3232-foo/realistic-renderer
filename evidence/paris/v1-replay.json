@@ -1,0 +1,92 @@
+{
+  "engine": "2f313935f4e4b45bd38da2abe14cc9d2452ca7dacbdcedf38d99a110b4fc1968",
+  "v1_scene": "9e4a269e763cb31d41bb2ac85470295a8663d2a88f05f15c9b33c13a4f3888b2",
+  "v1_light": "c5992b81e23b9ebea7063aca5e2f4f862ca4e39d50ca1eea65376b66e00dbf6a",
+  "device": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+  "views": {
+    "A": {
+      "identical": true,
+      "box": null
+    },
+    "A-walk": {
+      "identical": true,
+      "box": null
+    },
+    "A-rest": {
+      "identical": true,
+      "box": null
+    },
+    "B": {
+      "identical": true,
+      "box": null
+    },
+    "B-walk": {
+      "identical": true,
+      "box": null
+    },
+    "B-rest": {
+      "identical": true,
+      "box": null
+    },
+    "C": {
+      "identical": true,
+      "box": null
+    },
+    "C-walk": {
+      "identical": true,
+      "box": null
+    },
+    "C-rest": {
+      "identical": true,
+      "box": null
+    },
+    "D": {
+      "identical": true,
+      "box": null
+    },
+    "D-walk": {
+      "identical": true,
+      "box": null
+    },
+    "D-rest": {
+      "identical": true,
+      "box": null
+    },
+    "E": {
+      "identical": true,
+      "box": null
+    },
+    "E-walk": {
+      "identical": true,
+      "box": null
+    },
+    "E-rest": {
+      "identical": true,
+      "box": null
+    },
+    "F": {
+      "identical": true,
+      "box": null
+    },
+    "F-walk": {
+      "identical": true,
+      "box": null
+    },
+    "F-rest": {
+      "identical": true,
+      "box": null
+    },
+    "pool": {
+      "identical": true,
+      "box": null
+    },
+    "edge": {
+      "identical": true,
+      "box": null
+    },
+    "hinge": {
+      "identical": true,
+      "box": null
+    }
+  }
+}

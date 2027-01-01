@@ -1,0 +1,9 @@
+# Build and temporary scratch
+/build/
+/runs/
+__pycache__/
+*.part
+.DS_Store
+
+# Preserve large generated assets, deliverables and evidence:
+# assets/generated/*.glb, assets/generated/*.light.bin, dist/, studies/, evidence/

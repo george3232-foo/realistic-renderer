@@ -1,0 +1,20 @@
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/kali/Desktop/claude-projects/realistic-renderer/build/clang-diagnostics
+[ 39%] Built target rr_deps
+[ 43%] Building CXX object CMakeFiles/rr.dir/cmake_pch.hxx.pch
+[ 47%] Building CXX object CMakeFiles/rr.dir/src/gl.cpp.o
+[ 52%] Building CXX object CMakeFiles/rr.dir/src/main.cpp.o
+[ 56%] Building CXX object CMakeFiles/rr.dir/src/probe.cpp.o
+[ 60%] Building CXX object CMakeFiles/rr.dir/src/film.cpp.o
+[ 65%] Building CXX object CMakeFiles/rr.dir/src/viewer.cpp.o
+[ 69%] Building CXX object CMakeFiles/rr.dir/src/benchmark.cpp.o
+[ 73%] Building CXX object CMakeFiles/rr.dir/src/renderer.cpp.o
+[ 78%] Building CXX object CMakeFiles/rr.dir/src/upload.cpp.o
+[ 82%] Building CXX object CMakeFiles/rr.dir/src/app.cpp.o
+[ 86%] Building CXX object CMakeFiles/rr.dir/src/bake.cpp.o
+[ 91%] Building CXX object CMakeFiles/rr.dir/src/image.cpp.o
+[ 95%] Building CXX object CMakeFiles/rr.dir/src/scene.cpp.o
+[100%] Linking CXX executable rr
+[100%] Built target rr
+( cmake --preset $p && cmake --build --preset $p -j1; )  23.41s user 1.27s system 99% cpu 24.891 total

@@ -1,0 +1,22 @@
+{
+  "reflection": {
+    "mean_abs": 8.399134516460906,
+    "lower_third": 14.449675925925925,
+    "pixels_changed": 194400
+  },
+  "sun": {
+    "mean_abs": 1.5356230709876544,
+    "lower_third": 0.8344637345679012,
+    "pixels_changed": 60170
+  },
+  "time": {
+    "mean_abs": 7.513442001028807,
+    "lower_third": 8.791354166666666,
+    "pixels_changed": 382710
+  },
+  "era": {
+    "mean_abs": 11.560069444444444,
+    "lower_third": 4.778518518518519,
+    "pixels_changed": 182380
+  }
+}

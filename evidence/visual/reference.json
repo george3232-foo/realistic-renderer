@@ -1,0 +1,110 @@
+{
+  "guide_A": {
+    "ok": true,
+    "display": {
+      "maximum": 223,
+      "pixels": 230105,
+      "fraction": 0.9987196180555555,
+      "mean_rgb": 21.86114872685185
+    },
+    "linear_mae": 0.054715950042009354,
+    "linear_peak_error": 1.4530384540557861,
+    "samples": 32
+  },
+  "guide_B": {
+    "ok": true,
+    "display": {
+      "maximum": 239,
+      "pixels": 230056,
+      "fraction": 0.9985069444444444,
+      "mean_rgb": 19.5420703125
+    },
+    "linear_mae": 0.03862335905432701,
+    "linear_peak_error": 1.494765043258667,
+    "samples": 32
+  },
+  "guide_C": {
+    "ok": true,
+    "display": {
+      "maximum": 246,
+      "pixels": 230400,
+      "fraction": 1.0,
+      "mean_rgb": 37.848548900462966
+    },
+    "linear_mae": 0.06740891933441162,
+    "linear_peak_error": 2.8187944889068604,
+    "samples": 32
+  },
+  "guide_D": {
+    "ok": true,
+    "display": {
+      "maximum": 220,
+      "pixels": 230397,
+      "fraction": 0.9999869791666667,
+      "mean_rgb": 19.75865306712963
+    },
+    "linear_mae": 0.03197893500328064,
+    "linear_peak_error": 2.7089362144470215,
+    "samples": 32
+  },
+  "guide_E": {
+    "ok": true,
+    "display": {
+      "maximum": 224,
+      "pixels": 230375,
+      "fraction": 0.9998914930555556,
+      "mean_rgb": 18.812880497685185
+    },
+    "linear_mae": 0.07709559798240662,
+    "linear_peak_error": 1.1390093564987183,
+    "samples": 32
+  },
+  "guide_F": {
+    "ok": true,
+    "display": {
+      "maximum": 237,
+      "pixels": 230398,
+      "fraction": 0.9999913194444444,
+      "mean_rgb": 16.440303819444445
+    },
+    "linear_mae": 0.03923885151743889,
+    "linear_peak_error": 0.9870728850364685,
+    "samples": 32
+  },
+  "guide_pool": {
+    "ok": true,
+    "display": {
+      "maximum": 222,
+      "pixels": 230389,
+      "fraction": 0.9999522569444445,
+      "mean_rgb": 22.33127314814815
+    },
+    "linear_mae": 0.05672159790992737,
+    "linear_peak_error": 1.4669415950775146,
+    "samples": 32
+  },
+  "guide_edge": {
+    "ok": true,
+    "display": {
+      "maximum": 252,
+      "pixels": 230400,
+      "fraction": 1.0,
+      "mean_rgb": 10.78531394675926
+    },
+    "linear_mae": 0.04119164124131203,
+    "linear_peak_error": 5.1524553298950195,
+    "samples": 32
+  },
+  "guide_hinge": {
+    "ok": true,
+    "display": {
+      "maximum": 166,
+      "pixels": 230400,
+      "fraction": 1.0,
+      "mean_rgb": 26.28730324074074
+    },
+    "linear_mae": 0.040094971656799316,
+    "linear_peak_error": 0.6226876974105835,
+    "samples": 32
+  }
+}

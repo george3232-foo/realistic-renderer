@@ -1,0 +1,20 @@
+{
+  "chunks": [
+    {
+      "bytes": 2097152,
+      "submit_ms": 0.7452890022250358
+    },
+    {
+      "bytes": 2097152,
+      "submit_ms": 0.654989002214279
+    }
+  ],
+  "coarse_assets": 74315678,
+  "coarse_bytes": 349524,
+  "coarse_changed": true,
+  "fence_ms": 18.03686600032961,
+  "fine_bytes": 5592404,
+  "full_assets": 79558558,
+  "peak_including_both": 126036442,
+  "restored": true
+}

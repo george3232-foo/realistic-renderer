@@ -1,0 +1,14 @@
+{
+  "command": "build/riad/rr bench --scene riad --profile uhd720 --runs 3 --warmup 180 --frames 900 --optics --prepass --hidden --out evidence/riad/prepass-720",
+  "device": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+  "resolution": [1280, 720],
+  "frames_per_run": 900,
+  "runs": [
+    {"run": 1, "throughput_fps": 63.74140160733436, "loop_p95_ms": 17.55900599528104, "gpu_p95_ms": 17.230833, "cpu_p95_ms": 2.487585006747395, "main_draws": 260, "main_triangles": 174512, "rss_mib": 248.19921875, "charged_peak_mib": 159.97731971740723},
+    {"run": 2, "throughput_fps": 64.76583360159484, "loop_p95_ms": 17.705527992802672, "gpu_p95_ms": 17.610667, "cpu_p95_ms": 2.500277987564914, "main_draws": 260, "main_triangles": 174512, "rss_mib": 248.19921875, "charged_peak_mib": 159.97731971740723},
+    {"run": 3, "throughput_fps": 67.65595060437496, "loop_p95_ms": 16.490822992636822, "gpu_p95_ms": 16.448, "cpu_p95_ms": 2.2652420011581853, "main_draws": 260, "main_triangles": 174512, "rss_mib": 248.19921875, "charged_peak_mib": 159.97731971740723}
+  ],
+  "mean_throughput_fps": 65.38772889453472,
+  "peak_rss_mib": 248.19921875,
+  "peak_charged_mib": 159.97731971740723
+}

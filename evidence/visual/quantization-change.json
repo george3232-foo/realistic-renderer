@@ -1,0 +1,38 @@
+{
+  "A": {
+    "largest_error": 1,
+    "changed_pixels": 3525
+  },
+  "B": {
+    "largest_error": 1,
+    "changed_pixels": 4489
+  },
+  "C": {
+    "largest_error": 1,
+    "changed_pixels": 2710
+  },
+  "D": {
+    "largest_error": 1,
+    "changed_pixels": 2134
+  },
+  "E": {
+    "largest_error": 1,
+    "changed_pixels": 5619
+  },
+  "F": {
+    "largest_error": 1,
+    "changed_pixels": 3182
+  },
+  "pool": {
+    "largest_error": 1,
+    "changed_pixels": 5203
+  },
+  "edge": {
+    "largest_error": 1,
+    "changed_pixels": 5114
+  },
+  "hinge": {
+    "largest_error": 1,
+    "changed_pixels": 2030
+  }
+}

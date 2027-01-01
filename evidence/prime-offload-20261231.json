@@ -1,0 +1,46 @@
+{
+  "time": "2026-12-31T01:36:52.838776+05:30",
+  "display": ":0.0",
+  "checks": {
+    "Default": {
+      "glx": {
+        "exit": 0,
+        "stdout": "name of display: :0.0\ndisplay: :0  screen: 0\ndirect rendering: Yes\nExtended renderer info (GLX_MESA_query_renderer):\n    Vendor: Intel (0x8086)\n    Device: Mesa Intel(R) UHD Graphics 630 (CFL GT2) (0x3e9b)\n    Version: 26.1.2\n    Accelerated: yes\n    Video memory: 7780MB\n    Unified memory: yes\n    Preferred profile: core (0x1)\n    Max core profile version: 4.6\n    Max compat profile version: 4.6\n    Max GLES1 profile version: 1.1\n    Max GLES[23] profile version: 3.2\nOpenGL vendor string: Intel\nOpenGL renderer string: Mesa Intel(R) UHD Graphics 630 (CFL GT2)\nOpenGL core profile version string: 4.6 (Core Profile) Mesa 26.1.2-1\nOpenGL core profile shading language version string: 4.60\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.6 (Compatibility Profile) Mesa 26.1.2-1\nOpenGL shading language version string: 4.60\nOpenGL context flags: (none)\nOpenGL profile mask: compatibility profile\n\nOpenGL ES profile version string: OpenGL ES 3.2 Mesa 26.1.2-1\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+        "stderr": ""
+      },
+      "render": {
+        "exit": 0,
+        "stdout": "SDL version 3004004\ndriver x11\n{\n  \"vendor\": \"Intel\",\n  \"renderer\": \"Mesa Intel(R) UHD Graphics 630 (CFL GT2)\",\n  \"version\": \"4.6 (Core Profile) Mesa 26.1.2-1\",\n  \"glsl\": \"4.60\",\n  \"profile_mask\": 1,\n  \"max_texture\": 16384,\n  \"max_samples\": 16,\n  \"max_fragment_samplers\": 32,\n  \"max_vertex_attribs\": 16,\n  \"max_ubo_bytes\": 65536,\n  \"ubo_offset_alignment\": 32,\n  \"max_varying_components\": 128,\n  \"elapsed_bits\": 64,\n  \"timestamp_bits\": 64,\n  \"back_left_encoding\": \"0x8c40\",\n  \"depth24_only\": \"0x8cd5\",\n  \"rgba16f_and_d24\": \"0x8cd5\",\n  \"fp16_readback\": [\n    0.179931640625,\n    0.5,\n    2.0,\n    1.0\n  ],\n  \"triangle_center\": [\n    1.0,\n    0.25,\n    0.125,\n    1.0\n  ],\n  \"outside_triangle\": [\n    0.179931640625,\n    0.5,\n    2.0,\n    1.0\n  ],\n  \"srgb8_alpha8_and_d24\": \"0x8cd5\",\n  \"srgb8_readback\": [\n    118,\n    188,\n    255,\n    255\n  ],\n  \"gl_error\": \"0x0\"\n}\n",
+        "stderr": ""
+      },
+      "glx_ok": true,
+      "draw_ok": true,
+      "passed": true
+    },
+    "PRIME": {
+      "glx": {
+        "exit": 0,
+        "stdout": "name of display: :0.0\ndisplay: :0  screen: 0\ndirect rendering: Yes\nMemory info (GL_NVX_gpu_memory_info):\n    Dedicated video memory: 4096 MB\n    Total available memory: 4096 MB\n    Currently available dedicated video memory: 3721 MB\nOpenGL vendor string: NVIDIA Corporation\nOpenGL renderer string: NVIDIA GeForce GTX 1650/PCIe/SSE2\nOpenGL core profile version string: 4.6.0 NVIDIA 620.70.10\nOpenGL core profile shading language version string: 4.60 NVIDIA\nOpenGL core profile context flags: (none)\nOpenGL core profile profile mask: core profile\n\nOpenGL version string: 4.6.0 NVIDIA 620.70.10\nOpenGL shading language version string: 4.60 NVIDIA\nOpenGL context flags: (none)\nOpenGL profile mask: (none)\n\nOpenGL ES profile version string: OpenGL ES 3.2 NVIDIA 620.70.10\nOpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20\n\n",
+        "stderr": ""
+      },
+      "render": {
+        "exit": 0,
+        "stdout": "SDL version 3004004\ndriver x11\n{\n  \"vendor\": \"NVIDIA Corporation\",\n  \"renderer\": \"NVIDIA GeForce GTX 1650/PCIe/SSE2\",\n  \"version\": \"3.3.0 NVIDIA 620.70.10\",\n  \"glsl\": \"3.30 NVIDIA via Cg compiler\",\n  \"profile_mask\": 1,\n  \"max_texture\": 32768,\n  \"max_samples\": 32,\n  \"max_fragment_samplers\": 32,\n  \"max_vertex_attribs\": 16,\n  \"max_ubo_bytes\": 65536,\n  \"ubo_offset_alignment\": 256,\n  \"max_varying_components\": 124,\n  \"elapsed_bits\": 64,\n  \"timestamp_bits\": 64,\n  \"back_left_encoding\": \"0x2601\",\n  \"depth24_only\": \"0x8cd5\",\n  \"rgba16f_and_d24\": \"0x8cd5\",\n  \"fp16_readback\": [\n    0.179931640625,\n    0.5,\n    2.0,\n    1.0\n  ],\n  \"triangle_center\": [\n    1.0,\n    0.25,\n    0.125,\n    1.0\n  ],\n  \"outside_triangle\": [\n    0.179931640625,\n    0.5,\n    2.0,\n    1.0\n  ],\n  \"srgb8_alpha8_and_d24\": \"0x8cd5\",\n  \"srgb8_readback\": [\n    118,\n    188,\n    255,\n    255\n  ],\n  \"gl_error\": \"0x0\"\n}\n",
+        "stderr": ""
+      },
+      "glx_ok": true,
+      "draw_ok": true,
+      "passed": true
+    }
+  },
+  "module": "/usr/lib/xorg/modules/extensions/libglxserver_nvidia.so.620.70.10",
+  "xserver": "Thu Dec 31 01:36:26 2026  290172",
+  "xorg_messages": [
+    "[ 24545.343] (II) Loading sub module \"glxserver_nvidia\"",
+    "[ 24545.343] (II) LoadModule: \"glxserver_nvidia\"",
+    "[ 24545.343] (II) Loading /usr/lib/xorg/modules/extensions/libglxserver_nvidia.so",
+    "[ 24545.350] (II) Module glxserver_nvidia: vendor=\"NVIDIA Corporation\"",
+    "[ 24545.350] (II) NVIDIA: The X server supports PRIME Render Offload."
+  ],
+  "passed": true
+}

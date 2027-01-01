@@ -1,0 +1,14 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "uri": "assets/generated/riad.glb",
+  "numErrors": 0,
+  "numWarnings": 0,
+  "numInfos": 212,
+  "numHints": 994,
+  "counts": {
+    "BUFFER_VIEW_TARGET_MISSING": 994,
+    "UNUSED_OBJECT": 173,
+    "UNUSED_MESH_TANGENT": 30,
+    "IMAGE_NPOT_DIMENSIONS": 9
+  }
+}

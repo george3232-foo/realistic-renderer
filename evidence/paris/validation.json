@@ -1,0 +1,13 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "uri": "assets/generated/paris.glb",
+  "numErrors": 0,
+  "numWarnings": 0,
+  "numInfos": 528,
+  "numHints": 1610,
+  "counts": {
+    "BUFFER_VIEW_TARGET_MISSING": 1610,
+    "UNUSED_MESH_TANGENT": 230,
+    "UNUSED_OBJECT": 298
+  }
+}

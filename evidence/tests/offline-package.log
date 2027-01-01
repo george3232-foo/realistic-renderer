@@ -1,0 +1,104 @@
+verified cgltf
+verified mikk
+verified meshopt
+verified json
+verified MetalRoughSpheres
+verified MetalRoughSpheresCredit
+verified AlphaBlendModeTest
+verified AlphaBlendModeTestCredit
+verified NormalTangentMirrorTest
+verified NormalTangentMirrorTestCredit
+verified stb
+verified glm
+verified sdl
+{'name': 'chart', 'sha256': '2fbd0702ff09c1571eaf77509c655ff670f01b16e9b3a17dec64d1265595603c', 'atlas_size': 2048, 'charts': 0, 'rows': 0, 'meshes': 17, 'instances': {}, 'objects': 0}
+{'name': 'cards', 'sha256': '96a22b5cc5e5eac282eed011095baa19b827631ec0687242b06575c96d533995', 'atlas_size': 2048, 'charts': 0, 'rows': 0, 'meshes': 10, 'instances': {}, 'objects': 0}
+{'name': 'pole', 'sha256': 'a4cdd8752ad96e9737853c55e3eb225b58e56d946743bfe6c82f0a3a4c4fbc78', 'atlas_size': 2048, 'charts': 0, 'rows': 0, 'meshes': 1, 'instances': {}, 'objects': 0}
+{'name': 'canal-court', 'sha256': '9e4a269e763cb31d41bb2ac85470295a8663d2a88f05f15c9b33c13a4f3888b2', 'atlas_size': 2048, 'charts': 130, 'rows': 1266, 'meshes': 30, 'instances': {'rail': 48, 'pot': 24, 'bloom': 36, 'crown': 120, 'trunk': 120, 'orange': 4}, 'objects': 59}
+-- The C compiler identification is GNU 15.3.0
+-- The CXX compiler identification is GNU 15.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.6.1") found components: Crypto
+-- Found Python3: /usr/bin/python3 (found version "3.13.12") found components: Interpreter
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/kali/Desktop/claude-projects/realistic-renderer/build/package test-atP9miW1/CanalCourt/build/linux-release
+[  8%] Building C object CMakeFiles/rr_deps.dir/third_party/glad/src/gl.c.o
+[  8%] Building C object CMakeFiles/rr_deps.dir/.deps/mikk/mikktspace.c.o
+[ 13%] Building C object CMakeFiles/rr_deps.dir/src/import.c.o
+[ 17%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/vcacheoptimizer.cpp.o
+[ 21%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/vfetchoptimizer.cpp.o
+[ 26%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/allocator.cpp.o
+[ 30%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/indexgenerator.cpp.o
+[ 34%] Building CXX object CMakeFiles/rr_deps.dir/.deps/meshopt/src/simplifier.cpp.o
+[ 39%] Linking CXX static library librr_deps.a
+[ 39%] Built target rr_deps
+[ 43%] Building CXX object CMakeFiles/rr.dir/cmake_pch.hxx.gch
+[ 47%] Building CXX object CMakeFiles/rr.dir/src/viewer.cpp.o
+[ 52%] Building CXX object CMakeFiles/rr.dir/src/film.cpp.o
+[ 56%] Building CXX object CMakeFiles/rr.dir/src/benchmark.cpp.o
+[ 60%] Building CXX object CMakeFiles/rr.dir/src/renderer.cpp.o
+[ 65%] Building CXX object CMakeFiles/rr.dir/src/upload.cpp.o
+[ 69%] Building CXX object CMakeFiles/rr.dir/src/app.cpp.o
+[ 73%] Building CXX object CMakeFiles/rr.dir/src/bake.cpp.o
+[ 78%] Building CXX object CMakeFiles/rr.dir/src/image.cpp.o
+[ 82%] Building CXX object CMakeFiles/rr.dir/src/scene.cpp.o
+[ 86%] Building CXX object CMakeFiles/rr.dir/src/main.cpp.o
+[ 91%] Building CXX object CMakeFiles/rr.dir/src/gl.cpp.o
+[ 95%] Building CXX object CMakeFiles/rr.dir/src/probe.cpp.o
+[100%] Linking CXX executable rr
+[100%] Built target rr
+{
+  "atlas": 2048,
+  "coverage": 1532604,
+  "discarded_degenerate": 0,
+  "light_sha256": "c5992b81e23b9ebea7063aca5e2f4f862ca4e39d50ca1eea65376b66e00dbf6a",
+  "schema": 2,
+  "seconds": 44.1148394610027,
+  "source": "9e4a269e763cb31d41bb2ac85470295a8663d2a88f05f15c9b33c13a4f3888b2",
+  "spp": 24,
+  "sun": [
+    0.48,
+    0.8,
+    0.36
+  ],
+  "triangles": 54598,
+  "units": "cosine-integrated incoming diffuse divided by pi, no receiver albedo, no primary sun",
+  "vertices_compared": 29388,
+  "visibility_20_64_mae": 0.03413184896029077
+}
+Test project /home/kali/Desktop/claude-projects/realistic-renderer/build/package test-atP9miW1/CanalCourt/build/linux-release
+    Start 1: context
+1/8 Test #1: context ..........................   Passed    0.15 sec
+    Start 2: required_adapter
+2/8 Test #2: required_adapter .................   Passed    0.13 sec
+    Start 3: invalid_glb
+3/8 Test #3: invalid_glb ......................   Passed    0.12 sec
+    Start 4: device_gates
+4/8 Test #4: device_gates .....................   Passed    0.30 sec
+    Start 5: clearance
+5/8 Test #5: clearance ........................   Passed    0.63 sec
+    Start 6: material
+6/8 Test #6: material .........................   Passed    5.50 sec
+    Start 7: lighting
+7/8 Test #7: lighting .........................   Passed   14.54 sec
+    Start 8: settle
+8/8 Test #8: settle ...........................   Passed   16.28 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Label Time Summary:
+graphics    =  36.32 sec*proc (3 tests)
+
+Total Test time (real) =  37.66 sec
+21 compared; 0 different
+Offline rebuild, generated geometry and bake reproduced.

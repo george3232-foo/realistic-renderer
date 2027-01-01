@@ -1,0 +1,50 @@
+# Two bridges • London on the Thames
+
+## Aim
+
+Build an original historical river flight in Canal Court, `--scene thames`. The acceptance test is visual continuity: a viewer must recognise the same crossing on two passes, first during construction with both bridges in place, then with only the new roadway open. The masonry, boats, people and opposite banks must stay coherent in live reflections, under the arches and when the camera climbs above the road.
+
+## Observations before modelling
+
+* [Reference](https://x.com/mansfieldrv6/status/2137220859857117387/video/1): visual stream only, H.264, 1920 × 1080, 30 Hz. Decoded 1,048 pictures (34.9333 s). Peak mean absolute difference 35.6/255 between frames 523 and 524. Use the same two 524-frame durations. No source pixels, soundtrack, external renderer code or source project assets enter this scene.
+* At 960 × 540 the opening central round arch spans about x=427…622 (20% of the image); its crown is near y=228 and the gunwale of the loaded boat is near y=338. Adjacent openings are pointed. Dark starlings, tide marks, paired Gothic panels, a light balustrade and timber side spans separate this crossing from the wider ellipses behind it.
+* First passage: approach and pass a lighter, look along salt-stained intrados, come up between the two crossings, glance along a working derrick at road level, bank through the new arch. End by looking towards the north wharf, stair, warehouse yards, lantern and tall column. The second half clears the older crossing and temporary works; light façades, carts and a sloop appear.
+* RGB means on images reduced to 192 × 108: opening upper 26 rows [162,165,168], lower 34 rows [88,90,86]; frame 150 (old soffit) upper band [87,77,65]; frame 330 (new soffit) [36,43,50]. Second opening near f530 upper [174,174,174], lower [91,95,93]. At f970 the median intensity is 111. Use these as exposure guides, not targets for matching each pixel.
+* [Rennie's account](https://www.thames.me.uk/Rennie.htm) gives 150/140/130 ft clear spans, 24/22 ft piers at the springing and grey granite. It records the decision to build upstream of the old crossing and the projecting starlings. [British Museum, drawing 1940,0429.2](https://www.britishmuseum.org/collection/object/P_1940-0429-2) shows individual pier cofferdams, arches in stages and a distant St Paul's. Show a later stage with completed vaults and work on deck.
+* Treat these as construction and post-removal views, labelled by activity. The late 1820s to early 1830s transition is compressed. Exact survey, vessel tracks, appearance of every building and dates of removal are uncertain. Use original routes and invented river traffic.
+
+## Coordinates and shot
+
+* Metres, right handed, Y up, river level 0. Look along -Z when heading upstream; positive X is the City side. Set the new bridge centre at Z=0 and the old bridge near Z=54. Use an approximate 250 m wetted width, masonry quays with projecting landings. Put the horizon crossing several hundred metres upriver.
+* New clear spans 45.72, 42.672 and 39.624 m, pier widths 7.3152/6.7056. Use an elliptical intrados with explicit radial voussoirs, drum-like cutwaters, drafted spandrels, corbels, cornice, stone wall and oil lamps. Deck near +15 m, width about 16.5 m. In the first pass replace finished parapets, lamps and traffic with stacks of stone, labour and timber derricks.
+* Older bridge: broad navigation arch roughly 24–28 m flanked by narrow pointed arches; pointed masonry recesses, domed caps, individual balusters, temporary bracing, wet foundations and projecting timber aprons. Keep enough open space for the camera. Aim for a warmer, dirtier surface than the new bridge.
+* Layer waterside warehouses in red, ochre and soot, near-black pitched slate roofs, chimney pots, sashes, cream lintels, dockside pilings, yards, cranes, hoisted goods and stairs. Give the end of the flight a recognisable landmark group, including the Monument, a church spire and a new colonnaded building in the second state. South bank gets a square Gothic tower. Compose full depths, with a more economical distant skyline.
+* Model loaded wooden lighters, open wherries and spritsail boats with differing hulls, decking, thwart boards, rigging and wind-filled canvas. Build crews, labourers, walkers and drays in 3D. Animate river craft, oars, walking or working people, and include shadows and contact cues for them. Tie visible wood and fabric coordinates to moving models.
+* Use a sampled spline flight shared by `capture`, `view` and `film`. Include elevation, pan, pitch and a few degrees of bank. About 51° vertical view, 0.12 m near, 1.2 km far. Roll should read as an intentional bank. Inspect the two bridge passages at intermediate times. Switch state at the shutter gap; no cross-fading between epochs. Make the arc and framing legible at 16:9.
+* Provide camera scrub/bookmark inspection and a native replay. Movement on the river is a travelling camera; no game character, walkable building interiors or historical simulation required.
+
+## Light, materials and motion
+
+* Grey granite linear diffuse starting around (.51,.46,.41), older stone around (.42,.333,.212); timber heartwood around (.20,.092,.038); roofs charcoal/slate, weathered brick, dark glazing, pale wood glazing bars. Vary stone courses, chipped reveals, occlusion beneath projections and mineral staining. Combine geometry seams with filtered material detail. Add algae near tide line and reflected wave light in arch shadow.
+* Sun from downstream at about 46° elevation; fixed large-scale and fine shadow maps plus time-varying casters. Blue ambient shadow and reflected fill, warm light, reduced contrast in distant smoke and mist. Keep available depth under the arch. Render through the existing linear history and lens, with one display conversion.
+* The cloud environment uses [Poly Haven, Kloofendal 48d partly cloudy (Pure Sky)](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky), Greg Zaal and Jarod Guest, [CC0](https://polyhaven.com/license). 4K Radiance sha256 3061c00a16ecae748e84fd6c44c04804f539c118bb66325db858bad87b11bf88. Measured sky median radiance .381, brightest sample at (2437,479) in 4096 × 2048. Use the upper hemisphere, orient and compress highlights before embedding. No photographed buildings or water.
+* Water: moving short waves over longer wind-driven undulations, changing normals and specular breakup, Fresnel, opaque grey-green suspended sediment, shadowed reflections from a true mirrored render using the same sampled pose and clock. Guard projected edges and control aliasing in the distance. Add a wake or disturbed water around vessels and piers.
+* Movie target: 1,048 frames at 30 Hz in 1080p H.264, multisampled time and pixel jitter, modest shutter blur. Pipe the native film stream directly to FFmpeg 8.1 libx264; keep linear EXR for a hero view. Include original synthesised river, wind and work sounds. No music or borrowed audio.
+
+## Constraints measured locally
+
+* GCC 15.3, CMake 4.3.1, SDL3/GL 3.3, Python 3.13.12, NumPy 2.3.5, SciPy 1.16.3, Pillow 11.3. Probe passed on Mesa UHD 630 and prime-run GTX 1650 (4 GiB). Use the latter for movie export, confirm the Intel path independently.
+* 5.0 GiB available on disk. Avoid an uncompressed movie sequence. `/tmp` is RAM-backed. Keep tracked allocations under 320 MiB including film PBOs; report this separately from host buffers and driver memory. Budget roughly 65 MiB shadows, 135 MiB for 1080p film targets and readback, 120 MiB for meshes and textures. Use instances, cell culling and static shadow reuse.
+* Separate build/thames, assets/generated/thames.*, spec/thames.json, studies/thames, runs/thames, evidence/thames and dist/thames. Preserve earlier binaries, bakes, pictures and releases and unrelated workspace changes. No commit/push.
+
+## Verification and delivery
+
+1. Generate, validate GLB using Khronos validator, check that native load rejects no faces, capture diagnostic frames across both halves. Review silhouettes, seams, stairs, shade, reflected sky and the end of the move. Test the opposite view.
+2. Inspect actual exported support geometry for selected people, stacks, carts and deck hardware. Sample the route through both arch envelopes and the boat paths over the whole flight. Allow hulls to cross the waterline. Verify that the geometry remains attached during transforms.
+3. Check same-time repeat, live mirror, shadow update, actor movement, state change, RGB range and tracked memory. Run the SDL viewer, CTest and the older asset/release hash manifests. Save results as evidence. All in-chat JPEGs strictly below 1,048,576 bytes.
+4. Decode the entire film; verify frames, timing, dimensions, audio, continuity, luminance and mid-cut. Inspect a contact sheet and representative frames. Verify the offline archive and reproduce an image from the extracted folder on the same adapter.
+5. Deliver the movie, selected full-size images and HDR, runnable native scene, source and evidence. Document assumptions and any deviations here. Report measured results, including limits of image and movement fidelity.
+
+## Review notes
+
+The final route is a 120 Hz spline table per pass, including a banked glance at the tide tablet. The opening lighter was moved to clear both passes. The wharf camera stops 47 m off the quay to keep the full portico visible. This is a guided inspection route with camera look, scrubbing and epoch switching. The far-water geometry flattens beyond the main navigation area, retaining animated normals. The clouds are stored as a reduced, highlight-compressed 3072 × 768 hemisphere. The fixed sun uses an approximate direction. The 20 boats share a stylised wake model. Drivers and horse carts are staged, and the sailors have rigid poses; sweeps, pedestrians, workmen's tools, suspended stone and birds move. Pier and skiff details are approximate. Verification was expanded to both adapters after discovering an unstable derivative in a window branch. The final shader calculates its footprint outside that branch.

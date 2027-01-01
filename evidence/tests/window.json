@@ -1,0 +1,19 @@
+{
+  "adaptations": 0,
+  "angle": 90.0,
+  "distance": 0.0,
+  "drawable": [
+    960,
+    540
+  ],
+  "drawn": 134,
+  "eye": [
+    0.0,
+    1.649999976158142,
+    -6.199999809265137
+  ],
+  "interactive": 123,
+  "pitch": -8.0,
+  "samples": 8,
+  "yaw": 0.0
+}

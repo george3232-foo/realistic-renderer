@@ -1,0 +1,119 @@
+{
+  "generated": {
+    "glad": "2.0.8 --api gl:core=3.3 --extensions \"\" --reproducible c; CC0-1.0 AND Apache-2.0"
+  },
+  "sources": {
+    "sdl": {
+      "file": ".deps/sdl.src",
+      "url": "https://codeload.github.com/libsdl-org/SDL/tar.gz/refs/tags/release-3.4.4",
+      "license": "Zlib",
+      "sha256": "bbe4f47ffc784857dc51b63a029e1116be2b4557fc1c61213ecef91be22ec2b6",
+      "extract": [
+        "SDL-release-3.4.4/include/SDL3",
+        "SDL-release-3.4.4/LICENSE.txt"
+      ]
+    },
+    "glm": {
+      "file": ".deps/glm.src",
+      "url": "https://codeload.github.com/g-truc/glm/tar.gz/refs/tags/1.0.1",
+      "license": "MIT",
+      "sha256": "9f3174561fd26904b23f0db5e560971cbf9b3cbda0b280f04d5c379d03bf234c",
+      "extract": [
+        "glm-1.0.1/glm",
+        "glm-1.0.1/copying.txt"
+      ]
+    },
+    "cgltf": {
+      "file": ".deps/cgltf.src",
+      "url": "https://codeload.github.com/jkuhlmann/cgltf/tar.gz/refs/tags/v1.15",
+      "license": "MIT",
+      "sha256": "84e352092e5cd6aab7f66de62ddb66beb5e6f18d412ca9d12950d7a55bfef25a",
+      "extract": [
+        "cgltf-1.15/cgltf.h",
+        "cgltf-1.15/LICENSE"
+      ]
+    },
+    "meshopt": {
+      "file": ".deps/meshopt.src",
+      "url": "https://codeload.github.com/zeux/meshoptimizer/tar.gz/a225a5772c29aef9fc8c182791dcaba048817cf9",
+      "license": "MIT",
+      "sha256": "b8781a3253f3d66db330e220b0388d3b39b6a92038f50c0b717d4c18bdbfb0b1",
+      "extract": [
+        "meshoptimizer-a225a5772c29aef9fc8c182791dcaba048817cf9/src",
+        "meshoptimizer-a225a5772c29aef9fc8c182791dcaba048817cf9/LICENSE.md"
+      ]
+    },
+    "mikk": {
+      "file": ".deps/mikk.src",
+      "url": "https://codeload.github.com/mmikk/MikkTSpace/tar.gz/3e895b49d05ea07e4c2133156cfa94369e19e409",
+      "license": "Zlib",
+      "sha256": "aeba65ddee85a679133d510d71d00b108f603752f90b15b9ecf7777033f6e351",
+      "extract": [
+        "MikkTSpace-3e895b49d05ea07e4c2133156cfa94369e19e409/mikktspace.h",
+        "MikkTSpace-3e895b49d05ea07e4c2133156cfa94369e19e409/mikktspace.c"
+      ]
+    },
+    "stb": {
+      "file": ".deps/stb.src",
+      "url": "https://codeload.github.com/nothings/stb/tar.gz/21866938dc8288aec83f31bb02e655a0d3847cd7",
+      "license": "MIT",
+      "sha256": "53acae7521c3456309e5ca44a738819040e2c458b1a8e808d2950abbea5e146c",
+      "extract": [
+        "stb-21866938dc8288aec83f31bb02e655a0d3847cd7/stb_image.h",
+        "stb-21866938dc8288aec83f31bb02e655a0d3847cd7/stb_image_write.h",
+        "stb-21866938dc8288aec83f31bb02e655a0d3847cd7/LICENSE"
+      ]
+    },
+    "json": {
+      "file": ".deps/json.src",
+      "url": "https://raw.githubusercontent.com/nlohmann/json/v3.12.0/single_include/nlohmann/json.hpp",
+      "license": "MIT",
+      "sha256": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+      "extract": [
+        "json.hpp"
+      ]
+    },
+    "MetalRoughSpheres": {
+      "file": "assets/fixtures/MetalRoughSpheres/MetalRoughSpheres.glb",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/MetalRoughSpheres/glTF-Binary/MetalRoughSpheres.glb",
+      "sha256": "450c05557b0823a10835e32c05caf77a7b175eba94516555c1c9bb084f563f01",
+      "license": "CC-BY-4.0",
+      "credit": "Ed Mackey, Analytical Graphics, Inc. 2017; unmodified"
+    },
+    "MetalRoughSpheresCredit": {
+      "file": "assets/fixtures/MetalRoughSpheres/README.md",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/MetalRoughSpheres/README.md",
+      "sha256": "eb08e8ff7319411de570831de9a0630d4a748312d12489bbc3667c81f6a72425",
+      "license": "CC-BY-4.0",
+      "credit": "Ed Mackey, Analytical Graphics, Inc. 2017; unmodified"
+    },
+    "AlphaBlendModeTest": {
+      "file": "assets/fixtures/AlphaBlendModeTest/AlphaBlendModeTest.glb",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/AlphaBlendModeTest/glTF-Binary/AlphaBlendModeTest.glb",
+      "sha256": "37c3577d143071b42dd46e9d942b157837eb25c6340112171d7faecaa987b14e",
+      "license": "CC-BY-4.0",
+      "credit": "Ed Mackey, Analytical Graphics, Inc. 2018; unmodified"
+    },
+    "AlphaBlendModeTestCredit": {
+      "file": "assets/fixtures/AlphaBlendModeTest/README.md",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/AlphaBlendModeTest/README.md",
+      "sha256": "46fc7fc9379cf043985b3555d4d06e8383bdf2195c421ce2c494988c8bfe4bdc",
+      "license": "CC-BY-4.0",
+      "credit": "Ed Mackey, Analytical Graphics, Inc. 2018; unmodified"
+    },
+    "NormalTangentMirrorTest": {
+      "file": "assets/fixtures/NormalTangentMirrorTest/NormalTangentMirrorTest.glb",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/NormalTangentMirrorTest/glTF-Binary/NormalTangentMirrorTest.glb",
+      "sha256": "31ce5f3c873fc55531a17ccacf001e3d1d482a508695aa826fa79cc196e0ce78",
+      "license": "CC-BY-4.0",
+      "credit": "Ed Mackey, Analytical Graphics, Inc. 2018; unmodified"
+    },
+    "NormalTangentMirrorTestCredit": {
+      "file": "assets/fixtures/NormalTangentMirrorTest/README.md",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/6927e3f720516e33929f0361d564a2c075f4b3d2/Models/NormalTangentMirrorTest/README.md",
+      "sha256": "f7a39616f1e33b7b743dbac044a1fff1eb262c8488a718b1a2b7873b381997d8",
+      "license": "CC-BY-4.0",
+      "credit": "Ed Mackey, Analytical Graphics, Inc. 2018; unmodified"
+    }
+  }
+}

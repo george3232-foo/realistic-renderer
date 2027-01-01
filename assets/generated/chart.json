@@ -1,0 +1,10 @@
+{
+  "name": "chart",
+  "sha256": "2fbd0702ff09c1571eaf77509c655ff670f01b16e9b3a17dec64d1265595603c",
+  "atlas_size": 2048,
+  "charts": 0,
+  "rows": 0,
+  "meshes": 17,
+  "instances": {},
+  "objects": []
+}

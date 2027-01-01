@@ -1,0 +1,14 @@
+{
+  "atlas": 2048,
+  "coverage": 1218704,
+  "light_sha256": "3f68417a64e1269ded53bdf640214b7628991ffa41e7305950359570be0651a4",
+  "method": "cosine-weighted overcast access, 6 m local radius, atlas + vertex R8",
+  "receivers": 524955,
+  "samples": 40,
+  "schema": 2,
+  "seconds": 69.8247388539894,
+  "source": "724816d5f31fb2555a518590fdc785ecccec55e517d7964d9994e2f6bf605c22",
+  "triangles": 560913,
+  "vertex_samples": 24,
+  "vertices": 632815
+}

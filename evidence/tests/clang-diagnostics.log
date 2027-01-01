@@ -1,0 +1,15 @@
+Test project /home/kali/Desktop/claude-projects/realistic-renderer/build/clang-diagnostics
+    Start 1: context
+1/5 Test #1: context ..........................   Passed    0.15 sec
+    Start 2: required_adapter
+2/5 Test #2: required_adapter .................   Passed    0.14 sec
+    Start 3: invalid_glb
+3/5 Test #3: invalid_glb ......................   Passed    0.13 sec
+    Start 4: device_gates
+4/5 Test #4: device_gates .....................   Passed    0.32 sec
+    Start 5: clearance
+5/5 Test #5: clearance ........................   Passed    0.60 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   1.34 sec

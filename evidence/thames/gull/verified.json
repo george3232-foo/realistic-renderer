@@ -1,0 +1,10 @@
+{
+  "frames": 1048,
+  "duration": 34.933333,
+  "bytes": 74981301,
+  "audio_peak": 0.8629897832870483,
+  "largest_transition": 524,
+  "minimum_frame_change": 1.0116062242798354,
+  "max_pts_error_us": 0.33333333604446125,
+  "sha256": "98d2443f673b3f903b67c35fe7eae410e9d058e7580c71d0916b9c486b7c0f20"
+}

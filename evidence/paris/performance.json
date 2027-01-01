@@ -1,0 +1,40 @@
+{
+  "measurement": "paris fixed pose, one raster sample per frame",
+  "command": "build/paris/rr bench --scene paris --hidden --width 1280 --height 720 --optics --prepass --warmup 180 --frames 900 --runs 3 --out evidence/paris/bench",
+  "device": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+  "peak_bytes": 112873085,
+  "resolution": [
+    1280,
+    720
+  ],
+  "warmup": 180,
+  "runs": [
+    {
+      "run": 1,
+      "frames": 900,
+      "throughput_fps": 63.2099413323391,
+      "p95_loop_ms": 17.29460500064306,
+      "p95_gpu_ms": 17.320166999999998,
+      "p95_cpu_ms": 2.2301520075416192,
+      "missing": 0
+    },
+    {
+      "run": 2,
+      "frames": 900,
+      "throughput_fps": 63.58228137566886,
+      "p95_loop_ms": 17.539123000460677,
+      "p95_gpu_ms": 17.492167,
+      "p95_cpu_ms": 2.1164089994272217,
+      "missing": 0
+    },
+    {
+      "run": 3,
+      "frames": 900,
+      "throughput_fps": 63.66861520550657,
+      "p95_loop_ms": 17.56036600272637,
+      "p95_gpu_ms": 17.518917,
+      "p95_cpu_ms": 2.1494760003406554,
+      "missing": 0
+    }
+  ]
+}

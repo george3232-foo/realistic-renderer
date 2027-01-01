@@ -1,0 +1,47 @@
+{
+  "pole_tip": {
+    "ok": true,
+    "measured_xz": [
+      -0.5749391172416743,
+      -0.4418994944388667
+    ],
+    "error_texels": 1.1237350575938632
+  },
+  "thin_wall_gap_contact_slope": {
+    "ok": true,
+    "sunlight": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "offscreen_reflection": {
+    "ok": true,
+    "planar": {
+      "maximum": 239,
+      "pixels": 2622,
+      "fraction": 0.0028450520833333335,
+      "mean_rgb": 0.21176215277777777
+    },
+    "direct_pixels": 0
+  },
+  "lit_floor_and_shelter": {
+    "ok": true,
+    "wall": 0.14003972709178925,
+    "floor": 0.12808875739574432,
+    "shadow_mask": {
+      "maximum": 240,
+      "pixels": 405341,
+      "fraction": 0.43982313368055553,
+      "mean_rgb": 73.71353587962963
+    }
+  },
+  "door_updates": {
+    "ok": true,
+    "changed_pixels": [
+      36942,
+      16796
+    ]
+  }
+}

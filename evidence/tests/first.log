@@ -1,0 +1,41 @@
+Test project /home/kali/Desktop/claude-projects/realistic-renderer/build/linux-release
+    Start 1: context
+1/8 Test #1: context ..........................   Passed    0.15 sec
+    Start 2: required_adapter
+2/8 Test #2: required_adapter .................   Passed    0.13 sec
+    Start 3: invalid_glb
+3/8 Test #3: invalid_glb ......................   Passed    0.12 sec
+    Start 4: device_gates
+4/8 Test #4: device_gates .....................   Passed    0.30 sec
+    Start 5: clearance
+5/8 Test #5: clearance ........................   Passed    0.64 sec
+    Start 6: material
+6/8 Test #6: material .........................***Failed    5.65 sec
+lambert_and_ramp True
+authored_and_default_cutoffs False
+mirrored_tangent True
+metal_rough_progression True
+white_furnace False
+MetalRoughSpheres True
+AlphaBlendModeTest True
+NormalTangentMirrorTest True
+chart True
+malformed True
+gl33 True
+Failed: authored_and_default_cutoffs, white_furnace
+
+    Start 7: lighting
+7/8 Test #7: lighting .........................   Passed   14.32 sec
+    Start 8: settle
+8/8 Test #8: settle ...........................   Passed   16.27 sec
+
+88% tests passed, 1 tests failed out of 8
+
+Label Time Summary:
+graphics    =  36.24 sec*proc (3 tests)
+
+Total Test time (real) =  37.59 sec
+
+The following tests FAILED:
+	  6 - material (Failed)                                 graphics
+Errors while running CTest

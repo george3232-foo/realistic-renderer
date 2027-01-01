@@ -1,0 +1,307 @@
+{
+  "schema_revision": 1,
+  "revision_date": "2026-12-31",
+  "status": "proposed; no engine performance measurements",
+  "benchmark": "canal-court",
+  "profiles": {
+    "uhd720": {
+      "role": "first release",
+      "expected_renderer_contains": "UHD Graphics 630",
+      "software_allowed": false,
+      "output_px": [
+        1280,
+        720
+      ],
+      "internal_scale": 1,
+      "adaptive": false,
+      "fps_goal": 30,
+      "samples_per_pixel": 1,
+      "walking_water": "probe",
+      "rest_water": "planar",
+      "mirror_width_height_scale": 0.5,
+      "shadow_resolution_px": {
+        "near_static": 1024,
+        "near_dynamic": 1024,
+        "far_static": 512
+      },
+      "shadow_span_m": {
+        "near": 24,
+        "far": 64
+      },
+      "frame_ms": {
+        "p95": 33.333333333333336,
+        "p99": 41.666666666666664,
+        "max": 66.66666666666667,
+        "cpu_active_p95": 8,
+        "gpu_p95": 26
+      },
+      "gpu_allowance_ms": {
+        "shadows": 3,
+        "opaque_sky": 10,
+        "masked": 3,
+        "water_blend": 3,
+        "output": 3,
+        "upload_copy": 1,
+        "reserve": 3
+      },
+      "diagnostic_thresholds": {
+        "draws_main": 150,
+        "draws_all": 240,
+        "triangles_main": 350000,
+        "triangles_all": 650000
+      },
+      "memory_MiB": {
+        "gpu_cap": 320,
+        "peak_process_rss_cap": 768,
+        "allocation": {
+          "sampled_assets": 160,
+          "mesh": 64,
+          "targets": 48,
+          "dynamic": 16,
+          "reserve": 32
+        }
+      }
+    },
+    "gtx1080": {
+      "role": "stretch, needs verified context",
+      "expected_renderer_contains": "GTX 1650",
+      "output_px": [
+        1920,
+        1080
+      ],
+      "fps_goal": 60
+    },
+    "mobile540": {
+      "role": "exploratory, handset unselected",
+      "output_px": [
+        960,
+        540
+      ],
+      "fps_goal": 30
+    }
+  },
+  "scene": {
+    "units": "m",
+    "up": "+Y",
+    "seed": 630,
+    "sun_direction_to_source": [
+      0.48,
+      0.8,
+      0.36
+    ],
+    "sun_irradiance_rgb_relative": [
+      4,
+      3.7,
+      3.3
+    ],
+    "uniform_sky_radiance_rgb_relative": [
+      0.16,
+      0.21,
+      0.3
+    ],
+    "ev_compensation": 0,
+    "door": {
+      "hinge_xyz_m": [
+        -0.99,
+        0,
+        -8
+      ],
+      "time_s": [
+        16,
+        18
+      ],
+      "angle_deg": [
+        0,
+        90
+      ],
+      "axis": "+Y",
+      "interpolation": "smoothstep_clamped",
+      "closed_leaf_size_xyz_m": [
+        1.98,
+        2.38,
+        0.05
+      ],
+      "bottom_m": 0.01
+    },
+    "water_time": "replay_seconds",
+    "wind": "fixed",
+    "site": {
+      "xz_bounds_m": [
+        -12,
+        12,
+        -12,
+        8
+      ],
+      "pool_half_span_m": 3,
+      "pool_rim_m": 0.12,
+      "columns_x_m": [
+        -7,
+        -4.4,
+        -1.8,
+        1.8,
+        4.4,
+        7
+      ],
+      "columns_z_m": -4.8,
+      "column_width_m": 0.4,
+      "portal_z_m": -8,
+      "portal_width_m": 2,
+      "portal_height_m": 2.4
+    }
+  },
+  "replay": {
+    "duration_s": 30,
+    "poses_per_s": 30,
+    "frame_count": 900,
+    "frame_range_inclusive": [
+      0,
+      899
+    ],
+    "end_still_in_timed_run": false,
+    "interpolation": "piecewise linear, unwrapped yaw; yaw 0 faces -Z and +90 faces +X; pitch positive looks up",
+    "eye_height_m": 1.65,
+    "collision_radius_m": 0.25,
+    "fov_y_deg": 55,
+    "near_far_m": [
+      0.1,
+      180
+    ],
+    "columns": [
+      "time_s",
+      "x_m",
+      "z_m",
+      "yaw_deg",
+      "pitch_deg"
+    ],
+    "keyframes": [
+      [
+        0,
+        0,
+        6.5,
+        0,
+        -6
+      ],
+      [
+        4,
+        4.5,
+        4.5,
+        -38,
+        -12
+      ],
+      [
+        10,
+        4.5,
+        -3.8,
+        -48,
+        2
+      ],
+      [
+        14,
+        0,
+        -3.8,
+        0,
+        3
+      ],
+      [
+        16,
+        0,
+        -6.2,
+        0,
+        -8
+      ],
+      [
+        19,
+        0,
+        -6.55,
+        0,
+        -8
+      ],
+      [
+        22,
+        0,
+        -6.55,
+        -180,
+        -3
+      ],
+      [
+        24,
+        0,
+        -3.8,
+        -180,
+        -9
+      ],
+      [
+        28,
+        -4.5,
+        -3.8,
+        -215,
+        -15
+      ],
+      [
+        30,
+        -4.5,
+        -1,
+        -250,
+        -14
+      ]
+    ],
+    "still_times_s": {
+      "A": 0,
+      "B": 10,
+      "C": 16,
+      "D": 19,
+      "E": 22,
+      "F": 30
+    }
+  },
+  "measurement": {
+    "warmup_traversals": 1,
+    "capacity_runs": 3,
+    "swap_interval_capacity": 0,
+    "max_frames_in_flight": 2,
+    "timer_ring_frames": 8,
+    "percentile_method": "nearest_rank",
+    "paced_cadence_tolerance_ms": 2,
+    "paced_min_fraction": 0.99,
+    "sustained_minutes": 10,
+    "flag_p95_slowdown_over_fraction": 0.1
+  },
+  "still": {
+    "freeze_clock": true,
+    "quiet_ms": 200,
+    "jitter_bases": [
+      2,
+      3
+    ],
+    "samples": 8,
+    "full_quality_deadline_ms": 1000,
+    "idle_window_ms": 2000,
+    "idle_expected_draws": 0
+  },
+  "optional_adaptation": {
+    "fixed_gate_allowed": false,
+    "scales": [
+      1,
+      0.9,
+      0.8
+    ],
+    "gpu_window_frames": 60,
+    "downshift_p95_above_ms": 28,
+    "downshift_windows": 2,
+    "upshift_p95_below_ms": 22,
+    "upshift_windows": 4
+  },
+  "image_checks": {
+    "exact_by_default": true,
+    "reviewed_rounding_only": {
+      "max_8bit_error": 1,
+      "max_changed_pixel_fraction": 0.001
+    },
+    "shadow_tip_tolerance_texels": 2,
+    "linear_srgb_codes_8bit": {
+      "0.18": 118,
+      "0.5": 188
+    },
+    "srgb_tolerance_codes": 1
+  }
+}

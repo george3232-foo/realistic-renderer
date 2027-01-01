@@ -1,0 +1,29 @@
+{
+  "support_samples": {
+    "lamp": 90,
+    "derrick": 35,
+    "stack": 184,
+    "horse": 25,
+    "path": 1825,
+    "labourer": 389
+  },
+  "max_residual_mm": 0.0005187988456611947,
+  "boats": 20,
+  "passes": [
+    {
+      "samples": 2097,
+      "water_lower_bound_m": 0.9739824,
+      "new_overhead_m": 4.108924709262172,
+      "old_overhead_m": 3.669484203693978,
+      "boat_envelope_m": 3.508115818440751,
+      "old_apron_lateral_m": 2.3616016999999996,
+      "centre_hoist_horizontal_m": 6.550714438911969
+    },
+    {
+      "samples": 2097,
+      "water_lower_bound_m": 0.722311,
+      "new_overhead_m": 4.615383158922248,
+      "boat_envelope_m": 0.6510924901541496
+    }
+  ]
+}

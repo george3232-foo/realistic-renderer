@@ -1,0 +1,17 @@
+{
+  "atlas": 2048,
+  "channels": "sky integral, indirect radiance RGB (unit diffuse receiver)",
+  "coverage": 945619,
+  "diffuse_bounces": 3,
+  "discarded_degenerate": 0,
+  "gather_samples": 32,
+  "light_sha256": "33d005153ea48e003a0d04d950d507a10a8c1ac51359873cdcab6c49f6a67857",
+  "patch_samples": 40,
+  "schema": 2,
+  "seconds": 105.64307824301068,
+  "source": "ab2b31384b36e844dddc3cbfc4c2bf781c7a7eef6e4f0fcd824107484bc15711",
+  "spp": 72,
+  "triangles": 92434,
+  "vertex_samples": 64,
+  "vertices": 187840
+}

@@ -1,0 +1,24 @@
+Test project /home/kali/Desktop/claude-projects/realistic-renderer/build/linux-release
+    Start 1: context
+1/8 Test #1: context ..........................   Passed    0.18 sec
+    Start 2: required_adapter
+2/8 Test #2: required_adapter .................   Passed    0.15 sec
+    Start 3: invalid_glb
+3/8 Test #3: invalid_glb ......................   Passed    0.15 sec
+    Start 4: device_gates
+4/8 Test #4: device_gates .....................   Passed    0.30 sec
+    Start 5: clearance
+5/8 Test #5: clearance ........................   Passed    0.63 sec
+    Start 6: material
+6/8 Test #6: material .........................   Passed    5.64 sec
+    Start 7: lighting
+7/8 Test #7: lighting .........................   Passed   14.40 sec
+    Start 8: settle
+8/8 Test #8: settle ...........................   Passed   16.25 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Label Time Summary:
+graphics    =  36.29 sec*proc (3 tests)
+
+Total Test time (real) =  37.71 sec

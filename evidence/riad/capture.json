@@ -1,0 +1,88 @@
+{
+  "device": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+  "glb_sha256": "ab2b31384b36e844dddc3cbfc4c2bf781c7a7eef6e4f0fcd824107484bc15711",
+  "bake_sha256": "33d005153ea48e003a0d04d950d507a10a8c1ac51359873cdcab6c49f6a67857",
+  "exr_min_max": [
+    0.0,
+    19.0625
+  ],
+  "exr_to_png_max_error": 1,
+  "different_pixels": 1,
+  "projection_720x479": {
+    "table_xy": [
+      369.59,
+      385.82
+    ],
+    "sill_y": 451.9
+  },
+  "captures": {
+    "Riad.png": "1d4ab4f4b343300bbefdc53321d322577263c0b894bab2a1299d53edb01456f9",
+    "Riad.exr": "9828b6b83b8de0bd4948c2fee3f873c24b4798b3446165d7f52bdcd2f8b06ed6",
+    "Salon.png": "d02f8ba1a20549f09c9cbcadcd6668309e0cc46cce6b8a39a91e4ef180759df7"
+  },
+  "luma": {
+    "reference_mean": 166.24230070159487,
+    "render_mean": 167.25970851384628,
+    "mean_absolute_error": 24.97041348562336,
+    "sigma10_mean_absolute_error": 13.730340685390209,
+    "region_means_reference_render": {
+      "left": [
+        225.6,
+        226.7
+      ],
+      "right": [
+        196.8,
+        197.9
+      ],
+      "upper_arch": [
+        194.7,
+        196.4
+      ],
+      "roundel": [
+        181.9,
+        185.6
+      ],
+      "cedar": [
+        38.9,
+        42.4
+      ],
+      "lower_arch": [
+        121.2,
+        119.8
+      ],
+      "lamp": [
+        121.0,
+        120.0
+      ],
+      "side_tiles": [
+        82.3,
+        78.4
+      ],
+      "table": [
+        127.7,
+        130.4
+      ],
+      "chair": [
+        140.0,
+        138.6
+      ],
+      "sill": [
+        229.1,
+        229.8
+      ],
+      "west": [
+        78.9,
+        90.9
+      ],
+      "east": [
+        171.9,
+        168.4
+      ],
+      "centre_floor": [
+        89.6,
+        88.5
+      ]
+    }
+  },
+  "comparison_pixels_verified": true
+}

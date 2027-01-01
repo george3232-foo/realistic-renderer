@@ -1,0 +1,37 @@
+{
+  "aperture_radius_m": 0.0,
+  "asset": "9e4a269e763cb31d41bb2ac85470295a8663d2a88f05f15c9b33c13a4f3888b2",
+  "bake": "c5992b81e23b9ebea7063aca5e2f4f862ca4e39d50ca1eea65376b66e00dbf6a",
+  "code": "35bf70569c285ff532113f3430d282938d00ee90a37326378a7bdc17ff6092ef",
+  "display": "PNG, same display program as viewer",
+  "flags": {
+    "fps": "24",
+    "height": "1080",
+    "spp": "32",
+    "width": "1920"
+  },
+  "focus_m": 6.0,
+  "fps": 24,
+  "height": 1080,
+  "id": "e608b4b4fbe57ec0981851b9a67ef8799bb20c15738a68e4b3584f4f3aaf6101",
+  "linear": "RGB float32 OpenEXR, linear Rec.709 before exposure",
+  "renderer": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+  "schema": 1,
+  "seed": 630,
+  "shaders": {
+    "depth.frag": "caf5a1b401dbb8e1b460d23229d8e32d62c95f257cf85a06f20f5e81013d862e",
+    "history.frag": "b1758fa5f14a543071803a1ad131bdd1b3e2e212d20142aa479c5ffa10eb71a3",
+    "output.frag": "a5937a906716c1ec4c7af4fa4468f5c7a953221b4282509d156299e8bdc859d6",
+    "pbr.frag": "d414bb80b2326b5c03b2f0309b5f4e6c0c5f39203893c794acecbc2bfa88a614",
+    "screen.vert": "0f98dcefcb19810a7d6f43585ededdc3ac745bf155580f06589029bc88fb03f6",
+    "sky.frag": "8c58ca5dd2fcaaced1f9c2efac61ccfcdd3ef62ca566c432d41615fa4e42d8b0",
+    "surface.vert": "c495b596d3a6e896f4976b6bd56eac2183d5802814f797e5662e0343d33ab4bc",
+    "water.frag": "596b4f255de5bafe037ee7badfdab5ce9b5cb85b0b2ef0bf747f602891ecf860"
+  },
+  "shutter_degrees": 0.0,
+  "spec": "a7c3241fe7c8d900ee4219936f56d214da86eec7993520d7e60839cefd47752b",
+  "spp": 32,
+  "start_s": 0.0,
+  "version": "4.6 (Core Profile) Mesa 26.1.2-1",
+  "width": 1920
+}

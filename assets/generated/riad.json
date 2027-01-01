@@ -1,0 +1,10 @@
+{
+  "name": "riad",
+  "sha256": "ab2b31384b36e844dddc3cbfc4c2bf781c7a7eef6e4f0fcd824107484bc15711",
+  "atlas_size": 2048,
+  "charts": 2222,
+  "rows": 986,
+  "meshes": 142,
+  "instances": {},
+  "objects": []
+}

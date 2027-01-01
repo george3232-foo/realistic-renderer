@@ -1,0 +1,39 @@
+{
+  "court_sha256": "3cbdaf81345e80a6e3162fe421fcb9be9000f7a76b30e13285d9f6261365034d",
+  "instances": {
+    "rail": 48,
+    "pot": 24,
+    "bloom": 16,
+    "orange": 4,
+    "crown": 120,
+    "trunk": 116,
+    "trailing": 10,
+    "palm": 6,
+    "potrim": 24
+  },
+  "water_height": -0.07000000029802322,
+  "column_centres": [
+    -7.0,
+    -4.4,
+    -1.8,
+    1.8,
+    4.4,
+    7.0
+  ],
+  "support_points": 1560,
+  "worst_support_gap_mm": 0.0,
+  "door_sample_count": 361,
+  "minimum_jamb_mm": 9.369634606671173,
+  "right_jamb_worst_deg": 1.5,
+  "continuous_radial_margin_mm": 9.368773133416886,
+  "sill_mm": 9.999999776482582,
+  "lintel_mm": 9.999895095825106,
+  "rear_gap_m": 2.0199999904632566,
+  "door_local_roundtrip_m": 1.3322676295501878e-15,
+  "route_samples": 3601,
+  "nearest": "rim",
+  "nearest_time_s": 11.233333333333333,
+  "min_clearance_m": 0.4299999999999997,
+  "continuous_clearance_bound_m": 0.42416666666666414,
+  "max_speed_mps": 1.4000000000005386
+}

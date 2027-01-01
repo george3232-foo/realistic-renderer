@@ -1,0 +1,168 @@
+{
+  "captured_local_date": "2026-12-31",
+  "purpose": "Capability checks only. No engine or scene benchmark.",
+  "machine": {
+    "os": "Kali GNU/Linux Rolling 2026.1",
+    "kernel": "6.18.12+kali-amd64",
+    "session": "X11",
+    "cpu": "Intel Core i5-9300H",
+    "physical_cores": 4,
+    "logical_cpus": 8,
+    "mem_total_kib": 7967544,
+    "free_disk_gib_approx": 6.4,
+    "desktop_px": [
+      1920,
+      1080
+    ],
+    "refresh_hz": 59.98,
+    "default_unified_memory": true,
+    "secondary_gpu": "NVIDIA GeForce GTX 1650",
+    "nvidia_smi_memory_MiB": 4096,
+    "nvidia_driver": "620.70.10"
+  },
+  "method": {
+    "api": "SDL 3.4.4 runtime via Python ctypes; GL functions from SDL_GL_GetProcAddress",
+    "request": "OpenGL core 3.3, sRGB visual, double buffered, hidden 64x64 X11 window",
+    "steps": [
+      "Query actual vendor, renderer, version, GLSL, limits and timestamp widths.",
+      "Check default back-left encoding. Create a nearest-filtered D24 texture; draw and read buffers NONE. Check framebuffer status.",
+      "Enable color attachment 0. Add RGBA16F, check status, clear to test values and read one RGBA float pixel.",
+      "Replace color with SRGB8_ALPHA8, check status, turn on FRAMEBUFFER_SRGB, clear to same test values and read one RGBA unsigned byte pixel. Query GL error then release context and window."
+    ],
+    "clear_rgba_linear": [
+      0.18,
+      0.5,
+      2,
+      1
+    ],
+    "tokens": {
+      "0x8c40": "GL_SRGB",
+      "0x8cd5": "GL_FRAMEBUFFER_COMPLETE",
+      "0x0": "GL_NO_ERROR"
+    },
+    "limits": "No compiled scene shaders, draws, swap-chain pacing or residency measurements. Version override is a restricted-driver check only."
+  },
+  "trials": [
+    {
+      "request": "Default Intel X11",
+      "outcome": "capabilities verified",
+      "observed": {
+        "vendor": "Intel",
+        "renderer": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+        "version": "4.6 (Core Profile) Mesa 26.1.2-1",
+        "glsl": "4.60",
+        "profile_mask": 1,
+        "max_texture": 16384,
+        "max_samples": 16,
+        "max_fragment_samplers": 32,
+        "max_vertex_attribs": 16,
+        "max_ubo_bytes": 65536,
+        "ubo_offset_alignment": 32,
+        "max_varying_components": 128,
+        "elapsed_bits": 64,
+        "timestamp_bits": 64,
+        "back_left_encoding": "0x8c40",
+        "depth24_only": "0x8cd5",
+        "rgba16f_and_d24": "0x8cd5",
+        "fp16_readback": [
+          0.179931640625,
+          0.5,
+          2,
+          1
+        ],
+        "srgb8_alpha8_and_d24": "0x8cd5",
+        "srgb8_readback": [
+          118,
+          188,
+          255,
+          255
+        ],
+        "gl_error": "0x0"
+      }
+    },
+    {
+      "request": "MESA_GL_VERSION_OVERRIDE=3.3 MESA_GLSL_VERSION_OVERRIDE=330",
+      "outcome": "capabilities verified with Mesa overrides",
+      "observed": {
+        "vendor": "Intel",
+        "renderer": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+        "version": "3.3 (Core Profile) Mesa 26.1.2-1",
+        "glsl": "3.30",
+        "profile_mask": 1,
+        "max_texture": 16384,
+        "max_samples": 16,
+        "max_fragment_samplers": 32,
+        "max_vertex_attribs": 16,
+        "max_ubo_bytes": 65536,
+        "ubo_offset_alignment": 32,
+        "max_varying_components": 128,
+        "elapsed_bits": 64,
+        "timestamp_bits": 64,
+        "back_left_encoding": "0x8c40",
+        "depth24_only": "0x8cd5",
+        "rgba16f_and_d24": "0x8cd5",
+        "fp16_readback": [
+          0.179931640625,
+          0.5,
+          2,
+          1
+        ],
+        "srgb8_alpha8_and_d24": "0x8cd5",
+        "srgb8_readback": [
+          118,
+          188,
+          255,
+          255
+        ],
+        "gl_error": "0x0"
+      }
+    },
+    {
+      "request": "prime-run (GLX)",
+      "outcome": "failed",
+      "error": "SDL version 3004004\ndriver x11\nX Error of failed request:  BadValue (integer parameter out of range for operation)\n  Major opcode of failed request:  156 (NV-GLX)\n  Minor opcode of failed request:  6 ()\n  Value in failed request:  0x0\n  Serial number of failed request:  283\n  Current serial number in output stream:  283"
+    },
+    {
+      "request": "SDL_VIDEO_FORCE_EGL=1 prime-run",
+      "outcome": "wrong adapter; exclude from NVIDIA measurements",
+      "observed": {
+        "vendor": "Intel",
+        "renderer": "Mesa Intel(R) UHD Graphics 630 (CFL GT2)",
+        "version": "4.6 (Core Profile) Mesa 26.1.2-1",
+        "glsl": "4.60",
+        "profile_mask": 1,
+        "max_texture": 16384,
+        "max_samples": 16,
+        "max_fragment_samplers": 32,
+        "max_vertex_attribs": 16,
+        "max_ubo_bytes": 65536,
+        "ubo_offset_alignment": 32,
+        "max_varying_components": 128,
+        "elapsed_bits": 64,
+        "timestamp_bits": 64,
+        "back_left_encoding": "0x8c40",
+        "depth24_only": "0x8cd5",
+        "rgba16f_and_d24": "0x8cd5",
+        "fp16_readback": [
+          0.179931640625,
+          0.5,
+          2,
+          1
+        ],
+        "srgb8_alpha8_and_d24": "0x8cd5",
+        "srgb8_readback": [
+          118,
+          188,
+          255,
+          255
+        ],
+        "gl_error": "0x0"
+      }
+    },
+    {
+      "request": "SDL_VIDEO_FORCE_EGL=1, NVIDIA-only EGL vendor, PRIME offload",
+      "outcome": "failed",
+      "error": "RuntimeError: Could not get EGL display"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "validator": "2.0.0-dev.3.10",
+  "uri": "assets/generated/thames.glb",
+  "numErrors": 0,
+  "numWarnings": 0,
+  "numInfos": 561,
+  "numHints": 1960,
+  "counts": {
+    "BUFFER_VIEW_TARGET_MISSING": 1960,
+    "UNUSED_MESH_TANGENT": 280,
+    "UNUSED_OBJECT": 280,
+    "IMAGE_NPOT_DIMENSIONS": 1
+  }
+}

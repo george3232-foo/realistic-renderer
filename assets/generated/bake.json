@@ -1,0 +1,19 @@
+{
+  "atlas": 2048,
+  "coverage": 1532604,
+  "discarded_degenerate": 0,
+  "light_sha256": "c5992b81e23b9ebea7063aca5e2f4f862ca4e39d50ca1eea65376b66e00dbf6a",
+  "schema": 2,
+  "seconds": 44.72071725600108,
+  "source": "9e4a269e763cb31d41bb2ac85470295a8663d2a88f05f15c9b33c13a4f3888b2",
+  "spp": 24,
+  "sun": [
+    0.48,
+    0.8,
+    0.36
+  ],
+  "triangles": 54598,
+  "units": "cosine-integrated incoming diffuse divided by pi, no receiver albedo, no primary sun",
+  "vertices_compared": 29388,
+  "visibility_20_64_mae": 0.03413184896029077
+}

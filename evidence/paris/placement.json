@@ -1,0 +1,76 @@
+{
+  "supports": {
+    "tower foot": 20,
+    "planter": 215,
+    "slab": 39,
+    "tree": 20,
+    "sign": 25
+  },
+  "sample_count": 319,
+  "max_residual_mm": 0.00075,
+  "triangle_count": 560913,
+  "route_samples": 3601,
+  "minimum_route_clearance_m": 1.36006,
+  "landmarks_px": {
+    "mast": [
+      [
+        569.73,
+        507.51
+      ]
+    ],
+    "summit": [
+      [
+        570.51,
+        651.7
+      ]
+    ],
+    "second floor": [
+      [
+        573.33,
+        1172.24
+      ]
+    ],
+    "corner eave": [
+      [
+        515.61,
+        1201.82
+      ]
+    ],
+    "rear eave": [
+      [
+        789.69,
+        1287.9
+      ]
+    ],
+    "dial": [
+      [
+        805.65,
+        1174.34
+      ],
+      [
+        804.41,
+        1180.08
+      ],
+      [
+        764.45,
+        1180.48
+      ],
+      [
+        765.11,
+        1174.75
+      ]
+    ],
+    "cupola": [
+      [
+        781.77,
+        1065.79
+      ]
+    ]
+  },
+  "landmark_distance_px": {
+    "mast": 2.322,
+    "summit": 2.352,
+    "second floor": 5.408,
+    "cupola": 1.232
+  }
+}

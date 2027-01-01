@@ -1,0 +1,51 @@
+{
+  "canal-court": {
+    "version": "2.0.0-dev.3.10",
+    "numErrors": 2,
+    "numWarnings": 0,
+    "numInfos": 67,
+    "numHints": 315,
+    "codes": {
+      "VALUE_NOT_IN_RANGE": 2,
+      "BUFFER_VIEW_TARGET_MISSING": 315,
+      "UNUSED_OBJECT": 54,
+      "UNUSED_MESH_TANGENT": 13
+    }
+  },
+  "chart": {
+    "version": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 48,
+    "numHints": 119,
+    "codes": {
+      "BUFFER_VIEW_TARGET_MISSING": 119,
+      "UNUSED_MESH_TANGENT": 16,
+      "UNUSED_OBJECT": 32
+    }
+  },
+  "cards": {
+    "version": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 23,
+    "numHints": 70,
+    "codes": {
+      "BUFFER_VIEW_TARGET_MISSING": 70,
+      "UNUSED_MESH_TANGENT": 8,
+      "UNUSED_OBJECT": 15
+    }
+  },
+  "pole": {
+    "version": "2.0.0-dev.3.10",
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 3,
+    "numHints": 7,
+    "codes": {
+      "BUFFER_VIEW_TARGET_MISSING": 7,
+      "UNUSED_MESH_TANGENT": 1,
+      "UNUSED_OBJECT": 2
+    }
+  }
+}
